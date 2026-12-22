@@ -6,7 +6,7 @@ I'm a Romanian indie creator. I build HTML5 games for the browser and I use Grok
 
 | Game | Genre | Status | Links |
 |---|---|---|---|
-| **Outpost D.C.: Zombie Idle** | Idle / clicker with action | Live globally on CrazyGames (Full Launch) and GamePix | [Play on CrazyGames](https://www.crazygames.com/game/outpost-d-c-zombie-idle-aae) · [Play on GamePix](https://www.gamepix.com/play/outpost-d-c-zombie-idle) · [Showcase repo](https://github.com/bodytzu007/outpost-dc-zombie-idle) |
+| **Outpost D.C.: Zombie Idle** | Idle / clicker with action | Live globally on CrazyGames (Full Launch) | [Play on CrazyGames](https://www.crazygames.com/game/outpost-d-c-zombie-idle-aae) · [Showcase repo](https://github.com/bodytzu007/outpost-dc-zombie-idle) |
 | **Zelus Space Survivors** (working title: Orbit Overrun) | Sci-fi survival shooter | Live on GamePix | [Play on GamePix](https://www.gamepix.com/play/zelus-space-survivors) · [Showcase repo](https://github.com/bodytzu007/zelus-space-survivors) |
 | **Mole Dive** | Real-time digging / upgrade game | In development, near release | [Showcase repo](https://github.com/bodytzu007/mole-dive) |
 | **Army Sort: World Conquest** | Color-sorting puzzle with a world-map campaign | In development, near release | [Showcase repo](https://github.com/bodytzu007/pixel-army-sort) |
