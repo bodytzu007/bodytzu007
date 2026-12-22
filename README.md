@@ -11,6 +11,10 @@ I'm a Romanian indie creator. I build HTML5 games for the browser and I use Grok
 | **Mole Dive** | Real-time digging / upgrade game | In development, near release | [Showcase repo](https://github.com/bodytzu007/mole-dive) |
 | **Army Sort: World Conquest** | Color-sorting puzzle with a world-map campaign | In development, near release | [Showcase repo](https://github.com/bodytzu007/pixel-army-sort) |
 
+**Outpost D.C.: Zombie Idle**
+
+<a href="https://www.crazygames.com/game/outpost-d-c-zombie-idle-aae"><img src="assets/play-on-crazygames.svg" alt="Play Outpost D.C.: Zombie Idle on CrazyGames" height="44"></a>
+
 All four are plain HTML5 games (JavaScript, Canvas or Phaser) with the CrazyGames SDK integrated. Each showcase repo has screenshots, features and controls. The source code is kept in private repositories.
 
 ## Also: AI-made YouTube channels
